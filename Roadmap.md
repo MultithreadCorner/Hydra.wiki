@@ -21,6 +21,7 @@ Roadmap
 * Hydra-v2.2.x : 
   * Parallel multidimensional convolution algorithm.
   * Parallel kernel density estimation.  
-* Hydra-v2.3.x : 
+
+  
   
 
