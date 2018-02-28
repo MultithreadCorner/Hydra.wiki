@@ -26,7 +26,7 @@ cmake ..
 make
 ```
 
-## LLVM (OpenMP) install
+## LLVM (OpenMP) install (by Henry Schreiner, in 08/02/2018)
 
 If you want to use the OpenMP version, you'll need to have a non-Apple LLVM complier. You can get one with `brew install llvm`. Then, you'll need to set up your path with something like:
 
