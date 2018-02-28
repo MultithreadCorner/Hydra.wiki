@@ -1,5 +1,5 @@
 
-## Basic install
+## Basic install (by Henry Schreiner, in 08/02/2018)
 
 To install in a default macOS system:
 
