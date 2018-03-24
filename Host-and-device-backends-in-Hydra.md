@@ -13,9 +13,9 @@ First of all, download the files ```phsp_averaging_functor.inl```,   ```phsp_ave
 ```
 mkdir phsp 
 cd phsp
-wget  https://raw.githubusercontent.com/MultithreadCorner/Hydra/hydra_rc2.0/examples/phase_space/phsp_averaging_functor.inl
-wget  https://raw.githubusercontent.com/MultithreadCorner/Hydra/hydra_rc2.0/examples/phase_space/phsp_averaging_functor.cpp
-wget  https://raw.githubusercontent.com/MultithreadCorner/Hydra/hydra_rc2.0/examples/phase_space/phsp_averaging_functor.cu
+wget  https://raw.githubusercontent.com/MultithreadCorner/Hydra/master/examples/phase_space/phsp_averaging_functor.inl
+wget  https://raw.githubusercontent.com/MultithreadCorner/Hydra/master/examples/phase_space/phsp_averaging_functor.cpp
+wget  https://raw.githubusercontent.com/MultithreadCorner/Hydra/master/examples/phase_space/phsp_averaging_functor.cu
 
 ```
 As for all examples, the actual code is placed in the ```.inl``` file. The ```.cpp``` and ```.cu``` files does not implements any functionality, these files only includes the ```.inl``` file.   
