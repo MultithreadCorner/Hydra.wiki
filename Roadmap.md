@@ -14,11 +14,12 @@ where:
 Roadmap
 ==============
 
-* Hydra-v2.1.x : 
+* Hydra-v2.2.x : 
   * Refine the caching mechanism. 
   * Error propagation functionality. 
   * Adaptive multidimensional Genz-Malik quadrature.
-* Hydra-v2.2.x : 
+  * More common functors.
+* Hydra-v2.3.x : 
   * Parallel multidimensional convolution algorithm.
   * Parallel kernel density estimation.  
 
