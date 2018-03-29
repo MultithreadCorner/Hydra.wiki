@@ -25,4 +25,12 @@ Info in <TUnixSystem::ACLiC>: creating shared library /home/augalves/Hydra/examp
 
 # Calling Hydra scripts in interpreter mode
 
+Update [29/03/2018]: The issue https://sft.its.cern.ch/jira/browse/ROOT-9326  has been solved. 
+
 Unfortunately, due an issue in CLING, the ROOT's interactive interpreter, Hydra scripts can not be called in interpreter mode. There is a open JIRA ticket about this issue:  https://sft.its.cern.ch/jira/browse/ROOT-9326 
+
+
+# Calling Hydra scripts in compiler mode
+
+rootcling does not detect deleted default constructors correctly, which causes the compilation of some Hydra classes to fail.
+There is a open ticket on this issue: https://sft.its.cern.ch/jira/browse/ROOT-9335
