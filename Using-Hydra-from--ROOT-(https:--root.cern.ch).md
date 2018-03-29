@@ -1,13 +1,13 @@
 # Calling Hydra algorithms from ROOT (tested with ROOT 6.12/06)
 
 Hydra can be used to write ```c++``` scripts that can called directly from ROOT. These scripts can run in sequential mode using the ```CPP``` back-end or in parallel, using ```TBB``` back-end.
-Some examples of such scripts can be found in the ```Hydra/example/root_macros/```.
+Some examples of such scripts can be found in the ```Hydra/examples/root_macros/```.
 
-The steps below show hot to call the ```Hydra/example/root_macros/fit_gaussian.C``` macro from ROOT (at user's home directory):
+The steps below show hot to call the ```Hydra/examples/root_macros/fit_gaussian.C``` macro from ROOT (at user's home directory):
 
 1. `git clone https://github.com/MultithreadCorner/Hydra`
 2. `export ROOT_INCLUDE_PATH=~/Hydra`
-3. `root -b -q ~/Hydra/example/root_macros/fit_gaussian.C++` or 
+3. `root -b -q ~/Hydra/examples/root_macros/fit_gaussian.C++` or 
 ```
 ~: root
    ------------------------------------------------------------
