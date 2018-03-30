@@ -1,3 +1,3 @@
-![](https://github.com/MultithreadCorner/Hydra/blob/hydra_rc2.0/logo_Hydra.png)
+![](https://github.com/MultithreadCorner/Hydra/blob/masster/logo_Hydra.png)
 
 
